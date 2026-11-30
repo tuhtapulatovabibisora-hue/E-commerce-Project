@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#70c05b">
+  <title>Избранное — Северяночка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="favorites">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Северяночка — главная"><img src="images/logo%20(11).png" alt="Северяночка"></a>
+      <div class="catalog-wrap">
+        <button class="catalog-button" type="button" aria-expanded="false" aria-controls="catalog-panel"><span class="catalog-lines" aria-hidden="true"><i></i><i></i><i></i></span><span>Каталог</span></button>
+        <nav class="catalog-panel" id="catalog-panel" aria-label="Каталог товаров" hidden><a href="Категории.html">Все категории</a><a href="Все%20продукты.html">Все продукты</a><a href="Категория.html?category=молочные">Молочные продукты</a></nav>
+      </div>
+      <form class="search-form" role="search"><label class="sr-only" for="site-search">Найти товар</label><input id="site-search" type="search" name="q" placeholder="Найти товар" autocomplete="off"><button type="submit" aria-label="Искать товары"><span class="search-glass"></span></button></form>
+      <nav class="quick-links" aria-label="Основная навигация"><a class="quick-link" href="Избраное.html" aria-current="page"><img src="images/Frame%20211%20(3).png" alt=""><span>Избранное</span><b class="link-count" data-favorite-count hidden>0</b></a><a class="quick-link" href="Все%20продукты.html"><img src="images/Frame%20211%20(4).png" alt=""><span>Продукты</span></a><a class="quick-link" href="Корзина.html"><span class="cart-icon-wrap"><img src="images/Frame%20211%20(5).png" alt=""><b class="link-count" data-cart-count hidden>0</b></span><span>Корзина</span></a></nav>
+      <button class="profile-button" type="button" aria-label="Профиль пользователя"><span class="profile-avatar" aria-hidden="true">В</span><span>Вход</span><span class="profile-chevron" aria-hidden="true"></span></button>
+    </div>
+  </header>
+  <main class="content-section page-content">
+    <div class="section-heading"><h1>Избранное</h1></div>
+    <div class="category-products-layout favorites-layout">
+      <aside class="category-filter favorites-filter" aria-label="Фильтр избранных товаров">
+        <h2>Фильтр</h2>
+        <div class="category-filter-price">
+          <div class="category-filter-heading"><span>Цена</span><button type="button" data-clear-price-filter>Очистить</button></div>
+          <div class="price-inputs">
+            <label><span class="sr-only">Минимальная цена</span><input type="number" min="1" max="5000" value="1" data-price-min></label>
+            <span aria-hidden="true">—</span>
+            <label><span class="sr-only">Максимальная цена</span><input type="number" min="1" max="5000" value="5000" data-price-max></label>
+          </div>
+          <div class="price-slider">
+            <input type="range" min="1" max="5000" value="1" aria-label="Минимальная цена" data-price-range-min>
+            <input type="range" min="1" max="5000" value="5000" aria-label="Максимальная цена" data-price-range-max>
+          </div>
+        </div>
+      </aside>
+      <div>
+        <div class="product-grid favorites-product-grid" data-product-list></div>
+        <div class="empty-state" data-empty-state hidden><span class="empty-state-icon" aria-hidden="true">♡</span><h2>Пока здесь пусто</h2><p>Добавьте понравившиеся товары в избранное — они останутся здесь.</p><a class="primary-link" href="Все%20продукты.html">Перейти к продуктам</a></div>
+        <button type="button" class="show-more-favorites" data-show-more-favorites hidden>Показать ещё</button>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+   <div class="footer-inner">
+     <a class="footer-brand" href="index.html"><img src="images/logo%20(12).png" alt="Северяночка"></a>
+     <nav class="footer-nav" aria-label="Ссылки внизу страницы">
+       <a href="index.html">О компании</a>
+       <a href="Контакты.html">Контакты</a>
+       <a href="mailto:info@severyanochka.ru?subject=Вакансии">Вакансии</a>
+       <a href="index.html#статьи">Статьи</a>
+       <a href="Контакты.html#privacy-policy">Политика обработки персональных данных</a>
+     </nav>
+     <div class="footer-social" aria-label="Мы в социальных сетях">
+       <a class="footer-social-link footer-social-link--instagram" href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span></a>
+       <a class="footer-social-link footer-social-link--vk" href="https://vk.com/" aria-label="ВКонтакте" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">vk</span></a>
+       <a class="footer-social-link footer-social-link--facebook" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">f</span></a>
+       <a class="footer-social-link footer-social-link--ok" href="https://ok.ru/" aria-label="Одноклассники" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">ok</span></a>
+     </div>
+     <a class="footer-phone" href="tel:+78007773333"><span aria-hidden="true">☎</span>8 800 777 33 33</a>
+   </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

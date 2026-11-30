@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#70c05b">
+  <title>Главная — Северяночка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="Главная.html" aria-label="Северяночка — главная"><img src="images/logo%20(11).png" alt="Северяночка"></a>
+      <div class="catalog-wrap">
+        <button class="catalog-button" type="button" aria-expanded="false" aria-controls="catalog-panel"><span class="catalog-lines" aria-hidden="true"><i></i><i></i><i></i></span><span>Каталог</span></button>
+        <nav class="catalog-panel" id="catalog-panel" aria-label="Каталог товаров" hidden>
+          <a href="Категории.html">Все категории</a><a href="Все%20продукты.html">Все продукты</a>
+          <a href="Категория.html?category=молочные">Молочные продукты</a>
+        </nav>
+      </div>
+      <form class="search-form" role="search"><label class="sr-only" for="site-search">Найти товар</label><input id="site-search" type="search" name="q" placeholder="Найти товар" autocomplete="off"><button type="submit" aria-label="Искать товары"><span class="search-glass"></span></button></form>
+      <nav class="quick-links" aria-label="Основная навигация">
+        <a class="quick-link" href="Избраное.html"><img src="images/Frame%20211%20(3).png" alt=""><span>Избранное</span><b class="link-count" data-favorite-count hidden>0</b></a>
+        <a class="quick-link" href="Все%20продукты.html"><img src="images/Frame%20211%20(4).png" alt=""><span>Продукты</span></a>
+        <a class="quick-link" href="Корзина.html"><span class="cart-icon-wrap"><img src="images/Frame%20211%20(5).png" alt=""><b class="link-count" data-cart-count hidden>0</b></span><span>Корзина</span></a>
+      </nav>
+      <button class="profile-button" type="button" aria-label="Профиль пользователя"><span class="profile-avatar" aria-hidden="true">В</span><span>Вход</span><span class="profile-chevron" aria-hidden="true"></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero patterned-bg" aria-label="Бесплатная доставка"><img src="images/content-1208x200%20(1).png" alt="Доставка бесплатно от 1000 рублей"></section>
+    <section class="content-section promotions" id="акции">
+      <div class="section-heading"><div><h1>Акции</h1></div><a class="text-link" href="Все%20продукты.html">Все продукты <span aria-hidden="true">›</span></a></div>
+      <div class="sale-grid" data-sale-list></div>
+    </section>
+    <section class="content-section promotions" id="новинки">
+      <div class="section-heading"><div><h2>Новинки</h2></div><a class="text-link" href="Все%20продукты.html">Все продукты <span aria-hidden="true">›</span></a></div>
+      <div class="new-grid" data-new-list></div>
+    </section>
+    <section class="content-section promotions" id="покупали-раньше">
+      <div class="section-heading"><div><h2>Покупали раньше</h2></div><a class="text-link" href="Все%20продукты.html">Все продукты <span aria-hidden="true">›</span></a></div>
+      <div class="previous-grid" data-previous-list></div>
+    </section>
+    <section class="content-section special-offers-section">
+      <div class="section-heading"><h2>Специальные предложения</h2></div>
+      <div class="special-offers-grid">
+        <article class="special-offer-card special-offer-card--loyalty">
+          <div class="special-offer-copy">
+            <h3>Оформите карту<br>«Северяночка»</h3>
+            <p>И получайте бонусы при покупке в магазинах и на сайте</p>
+          </div>
+          <img src="images/Карта%20лояльности-10%201.png" alt="Бонусная карта Северяночка">
+        </article>
+        <article class="special-offer-card special-offer-card--bonus">
+          <div class="special-offer-copy">
+            <h3>Покупайте<br>акционные товары</h3>
+            <p>И получайте вдвое больше бонусов</p>
+          </div>
+          <img src="images/73%201.png" alt="Корзина с продуктами">
+        </article>
+      </div>
+    </section>
+    <section class="content-section store-locations-section" aria-labelledby="store-locations-title">
+      <div class="section-heading"><h2 id="store-locations-title">Наши магазины</h2></div>
+      <div class="store-location-tabs" role="group" aria-label="Выберите населённый пункт">
+        <button class="store-location-tab is-active" type="button" data-store-location="посёлок Щельяюр, Ижемский район, Республика Коми" aria-pressed="true">п.Щельяюр</button>
+        <button class="store-location-tab" type="button" data-store-location="деревня Вертеп, Ижемский район, Республика Коми" aria-pressed="false">д.Вертеп</button>
+        <button class="store-location-tab" type="button" data-store-location="село Краснобор, Ижемский район, Республика Коми" aria-pressed="false">с.Краснобор</button>
+        <button class="store-location-tab" type="button" data-store-location="деревня Диюр, Ижемский район, Республика Коми" aria-pressed="false">д.Диюр</button>
+      </div>
+      <div class="store-map-frame">
+        <iframe data-store-map title="Карта магазинов Северяночка" src="https://maps.google.com/maps?q=%D0%BF%D0%BE%D1%81%D1%91%D0%BB%D0%BE%D0%BA%20%D0%A9%D0%B5%D0%BB%D1%8C%D1%8F%D1%8E%D1%80%2C%20%D0%98%D0%B6%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%9A%D0%BE%D0%BC%D0%B8&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <span class="store-map-cover" aria-hidden="true"></span>
+        <span class="store-map-marker" role="img" aria-label="Корзина на карте">
+          <span class="store-map-marker-icon" aria-hidden="true">🛒</span>
+        </span>
+      </div>
+    </section>
+    <section class="content-section articles-section" id="статьи">
+      <div class="section-heading"><h2>Статьи</h2><a class="text-link" href="#список-статей">Все статьи <span aria-hidden="true">›</span></a></div>
+      <div class="article-grid" id="список-статей">
+        <article class="article-card">
+          <img class="article-image" src="images/image%205.png" alt="Покупатель в защитной маске">
+          <div class="article-body">
+            <time datetime="2021-03-05">05.03.2021</time>
+            <h3>Режим использования масок и перчаток в магазинах</h3>
+            <p>Советы, которые помогут сделать поход в магазин комфортнее и безопаснее для вас и окружающих.</p>
+            <details class="article-details"><summary><span>Подробнее</span><span class="article-close">Свернуть</span></summary><p>Соблюдайте актуальные рекомендации органов здравоохранения, поддерживайте гигиену рук и уточняйте действующие правила посещения магазина.</p></details>
+          </div>
+        </article>
+        <article class="article-card">
+          <img class="article-image" src="images/image%205%20(1).png" alt="Весенние цветущие ветви на фоне неба">
+          <div class="article-body">
+            <time datetime="2021-03-05">05.03.2021</time>
+            <h3>Весеннее настроение для каждой семьи</h3>
+            <p>8 Марта — это тюльпаны, приятные сюрпризы и тёплые пожелания для самых близких.</p>
+            <details class="article-details"><summary><span>Подробнее</span><span class="article-close">Свернуть</span></summary><p>Добавьте к празднику любимые блюда, свежие фрукты и небольшие знаки внимания. Пусть весенний день станет поводом собраться вместе.</p></details>
+          </div>
+        </article>
+        <article class="article-card">
+          <img class="article-image" src="images/image%205%20(2).png" alt="Разнообразные продукты и готовые блюда">
+          <div class="article-body">
+            <time datetime="2020-02-22">22.02.2020</time>
+            <h3>ЗОЖ или фастфуд: как найти баланс?</h3>
+            <p>Любимые блюда и разнообразный рацион могут дополнять друг друга. Главное — выбирать осознанно.</p>
+            <details class="article-details"><summary><span>Подробнее</span><span class="article-close">Свернуть</span></summary><p>Составляйте меню с разными продуктами, не забывайте о свежих овощах и фруктах и выбирайте порции, которые подходят именно вам.</p></details>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+   <div class="footer-inner">
+     <a class="footer-brand" href="index.html"><img src="images/logo%20(12).png" alt="Северяночка"></a>
+     <nav class="footer-nav" aria-label="Ссылки внизу страницы">
+       <a href="index.html">О компании</a>
+       <a href="Контакты.html">Контакты</a>
+       <a href="mailto:info@severyanochka.ru?subject=Вакансии">Вакансии</a>
+       <a href="index.html#статьи">Статьи</a>
+       <a href="Контакты.html#privacy-policy">Политика обработки персональных данных</a>
+     </nav>
+     <div class="footer-social" aria-label="Мы в социальных сетях">
+       <a class="footer-social-link footer-social-link--instagram" href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span></a>
+       <a class="footer-social-link footer-social-link--vk" href="https://vk.com/" aria-label="ВКонтакте" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">vk</span></a>
+       <a class="footer-social-link footer-social-link--facebook" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">f</span></a>
+       <a class="footer-social-link footer-social-link--ok" href="https://ok.ru/" aria-label="Одноклассники" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">ok</span></a>
+     </div>
+     <a class="footer-phone" href="tel:+78007773333"><span aria-hidden="true">☎</span>8 800 777 33 33</a>
+   </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
